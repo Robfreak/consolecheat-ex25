@@ -1,0 +1,229 @@
+{
+  "note": "Cross-check only: achievement names and the Hidden column (facts) from the bg3.wiki Achievements table. Descriptions are not copied (Larian text, not under a free license).",
+  "source": "https://bg3.wiki/wiki/Achievements",
+  "retrieved": "2026-12-16",
+  "games": {
+    "Q64441774": {
+      "achievements": 54,
+      "platinumNotInList": true,
+      "entries": [
+        {
+          "name": "A Grym Fate",
+          "hidden": true
+        },
+        {
+          "name": "Absolute Power Corrupts",
+          "hidden": true
+        },
+        {
+          "name": "Action Surge",
+          "hidden": false
+        },
+        {
+          "name": "All's Well That Ends Well",
+          "hidden": true
+        },
+        {
+          "name": "Bedrolls and Breakfast",
+          "hidden": false
+        },
+        {
+          "name": "Bookworm",
+          "hidden": false
+        },
+        {
+          "name": "Bottoms Up",
+          "hidden": false
+        },
+        {
+          "name": "Busker",
+          "hidden": false
+        },
+        {
+          "name": "Ceremorphosis",
+          "hidden": true
+        },
+        {
+          "name": "Crash Landing",
+          "hidden": false
+        },
+        {
+          "name": "Critical Hit",
+          "hidden": false
+        },
+        {
+          "name": "Descent From Avernus",
+          "hidden": false
+        },
+        {
+          "name": "Devil's in the Details",
+          "hidden": false
+        },
+        {
+          "name": "Dig for Victory",
+          "hidden": false
+        },
+        {
+          "name": "Embrace Your Urge",
+          "hidden": true
+        },
+        {
+          "name": "Escapologist",
+          "hidden": false
+        },
+        {
+          "name": "Expand Your Mind",
+          "hidden": true
+        },
+        {
+          "name": "Fancy Footwork",
+          "hidden": false
+        },
+        {
+          "name": "Fetch Quest",
+          "hidden": false
+        },
+        {
+          "name": "First Blood",
+          "hidden": true
+        },
+        {
+          "name": "Fists of Fury",
+          "hidden": false
+        },
+        {
+          "name": "Foehammer",
+          "hidden": true
+        },
+        {
+          "name": "Forged in Blood and Fire",
+          "hidden": true
+        },
+        {
+          "name": "Hero of the Forgotten Realms",
+          "hidden": true
+        },
+        {
+          "name": "Homebrewer",
+          "hidden": false
+        },
+        {
+          "name": "Hot Date",
+          "hidden": true
+        },
+        {
+          "name": "Interfectorem Draconis",
+          "hidden": true
+        },
+        {
+          "name": "Jack-of-all-Trades",
+          "hidden": false
+        },
+        {
+          "name": "Just a Nibble",
+          "hidden": true
+        },
+        {
+          "name": "Kill Two Birds With One Gnome",
+          "hidden": false
+        },
+        {
+          "name": "Leave No One Behind",
+          "hidden": true
+        },
+        {
+          "name": "Loophole",
+          "hidden": true
+        },
+        {
+          "name": "Mind Blown",
+          "hidden": true
+        },
+        {
+          "name": "Murder in Baldur's Gate",
+          "hidden": true
+        },
+        {
+          "name": "No Free Lunches",
+          "hidden": true
+        },
+        {
+          "name": "No Penny Required",
+          "hidden": false
+        },
+        {
+          "name": "Non-Invasive Procedure",
+          "hidden": false
+        },
+        {
+          "name": "Outsourcing",
+          "hidden": false
+        },
+        {
+          "name": "Penny Pincher",
+          "hidden": false
+        },
+        {
+          "name": "Pest Control",
+          "hidden": true
+        },
+        {
+          "name": "Punch Drunk",
+          "hidden": false
+        },
+        {
+          "name": "Repairing the Weave",
+          "hidden": true
+        },
+        {
+          "name": "Roleplayer",
+          "hidden": false
+        },
+        {
+          "name": "Rude, Crude, and Full of Attitude",
+          "hidden": true
+        },
+        {
+          "name": "She Cannot Be Caged!",
+          "hidden": true
+        },
+        {
+          "name": "Shove Off",
+          "hidden": false
+        },
+        {
+          "name": "Sins of the Father",
+          "hidden": true
+        },
+        {
+          "name": "Taking Blood",
+          "hidden": true
+        },
+        {
+          "name": "The City Awaits",
+          "hidden": true
+        },
+        {
+          "name": "The Lich-Queen's Wrath",
+          "hidden": true
+        },
+        {
+          "name": "The Plot Thickens",
+          "hidden": true
+        },
+        {
+          "name": "To Bloom in Darkest Night",
+          "hidden": true
+        },
+        {
+          "name": "Under Lock and Key",
+          "hidden": true
+        },
+        {
+          "name": "You Have Two Hands for a Reason",
+          "hidden": true
+        }
+      ]
+    }
+  }
+}

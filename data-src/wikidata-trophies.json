@@ -1,0 +1,1034 @@
+{
+  "source": "Wikidata",
+  "license": "CC0 1.0",
+  "query": "items that are an instance of Platinum/Gold/Silver/Bronze trophy (Q123348925, Q123348933, Q123348917, Q123348929)",
+  "retrieved": "2026-12-16",
+  "games": {
+    "Q4039657": {
+      "en": "Grand Theft Auto IV: Complete Edition",
+      "de": "Grand Theft Auto IV: The Complete Edition"
+    },
+    "Q64441774": {
+      "en": "Baldur's Gate 3",
+      "de": "Baldur’s Gate 3"
+    },
+    "Q94797": {
+      "en": "Grand Theft Auto IV",
+      "de": "Grand Theft Auto IV"
+    }
+  },
+  "trophies": [
+    {
+      "qid": "Q123348995",
+      "name": "Key To The City",
+      "grades": [
+        "gold"
+      ],
+      "secret": false,
+      "games": [
+        "Q94797",
+        "Q4039657"
+      ],
+      "platforms": [
+        "PS3"
+      ],
+      "playstationTrophiesId": "grand-theft-auto-iv/trophy/3181-key-to-the-city",
+      "exactMatch": [
+        "https://psnprofiles.com/trophy/12-grand-theft-auto-iv/41-key-to-the-city",
+        "https://truesteamachievements.com/a2082878/key-to-the-city-achievement",
+        "https://www.exophase.com/achievement/grand-theft-auto-iv-steam/2208705-key-to-the-city/",
+        "https://www.exophase.com/achievement/gta-iv-xbox-360/2327-key-to-the-city/",
+        "https://www.exophase.com/trophy/grand-theft-auto-iv/14506-key-to-the-city/",
+        "https://www.trueachievements.com/a29514/key-to-the-city-achievement"
+      ]
+    },
+    {
+      "qid": "Q138798191",
+      "name": "Descent From Avernus",
+      "grades": [
+        "bronze"
+      ],
+      "secret": true,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/descent-from-avernus",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Descent_From_Avernus"
+      ]
+    },
+    {
+      "qid": "Q138798278",
+      "name": "Bedrolls and Breakfast",
+      "grades": [
+        "bronze"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/bedrolls-and-breakfast",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Bedrolls_and_Breakfast"
+      ]
+    },
+    {
+      "qid": "Q138798328",
+      "name": "The Plot Thickens",
+      "grades": [
+        "bronze"
+      ],
+      "secret": true,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/the-plot-thickens",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#The_Plot_Thickens"
+      ]
+    },
+    {
+      "qid": "Q138798329",
+      "name": "The City Awaits",
+      "grades": [
+        "bronze"
+      ],
+      "secret": true,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/the-city-awaits",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#The_City_Awaits"
+      ]
+    },
+    {
+      "qid": "Q138798330",
+      "name": "All's Well That Ends Well",
+      "grades": [
+        "gold"
+      ],
+      "secret": true,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/alls-well-that-ends-well",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#All's_Well_That_Ends_Well"
+      ]
+    },
+    {
+      "qid": "Q138798331",
+      "name": "Absolute Power Corrupts",
+      "grades": [
+        "silver"
+      ],
+      "secret": true,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/absolute-power-corrupts",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Absolute_Power_Corrupts"
+      ]
+    },
+    {
+      "qid": "Q138798332",
+      "name": "Hero of the Forgotten Realms",
+      "grades": [
+        "silver"
+      ],
+      "secret": true,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/hero-of-the-forgotten-realms",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Hero_of_the_Forgotten_Realms"
+      ]
+    },
+    {
+      "qid": "Q138798333",
+      "name": "Sins of the Father",
+      "grades": [
+        "silver"
+      ],
+      "secret": true,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/sins-of-the-father",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Sins_of_the_Father"
+      ]
+    },
+    {
+      "qid": "Q138798334",
+      "name": "Ceremorphosis",
+      "grades": [
+        "silver"
+      ],
+      "secret": true,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/ceremorphosis",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Ceremorphosis"
+      ]
+    },
+    {
+      "qid": "Q138798335",
+      "name": "Roleplayer",
+      "grades": [
+        "bronze"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/roleplayer",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Roleplayer"
+      ]
+    },
+    {
+      "qid": "Q138798337",
+      "name": "Expand Your Mind",
+      "grades": [
+        "bronze"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/expand-your-mind",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Expand_Your_Mind"
+      ]
+    },
+    {
+      "qid": "Q138798338",
+      "name": "Dig for Victory",
+      "grades": [
+        "bronze"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/dig-for-victory",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Dig_for_Victory"
+      ]
+    },
+    {
+      "qid": "Q138798339",
+      "name": "No Penny Required",
+      "grades": [
+        "bronze"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/no-penny-required",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#No_Penny_Required"
+      ]
+    },
+    {
+      "qid": "Q138798340",
+      "name": "Escapologist",
+      "grades": [
+        "bronze"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/escapologist",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Escapologist"
+      ]
+    },
+    {
+      "qid": "Q138798341",
+      "name": "Outsourcing",
+      "grades": [
+        "bronze"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/outsourcing",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Outsourcing"
+      ]
+    },
+    {
+      "qid": "Q138798342",
+      "name": "Jack-of-all-Trades",
+      "grades": [
+        "bronze"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/jack-of-all-trades",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Jack-of-all-Trades"
+      ]
+    },
+    {
+      "qid": "Q138798343",
+      "name": "Homebrewer",
+      "grades": [
+        "bronze"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/homebrewer",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Homebrewer"
+      ]
+    },
+    {
+      "qid": "Q138798344",
+      "name": "You Have Two Hands for a Reason",
+      "grades": [
+        "bronze"
+      ],
+      "secret": true,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/you-have-two-hands-for-a-reason",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#You_Have_Two_Hands_for_a_Reason"
+      ]
+    },
+    {
+      "qid": "Q138798345",
+      "name": "Rude, Crude, and full of Attitude",
+      "grades": [
+        "bronze"
+      ],
+      "secret": true,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/rude-crude-and-full-of-attitude",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Rude,_Crude,_and_full_of_Attitude"
+      ]
+    },
+    {
+      "qid": "Q138798346",
+      "name": "Forged in Blood and Fire",
+      "grades": [
+        "bronze"
+      ],
+      "secret": true,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/forged-in-blood-and-fire",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Forged_in_Blood_and_Fire"
+      ]
+    },
+    {
+      "qid": "Q138798347",
+      "name": "Under Lock and Key",
+      "grades": [
+        "bronze"
+      ],
+      "secret": true,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/under-lock-and-key",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Under_Lock_and_Key"
+      ]
+    },
+    {
+      "qid": "Q138798348",
+      "name": "She Cannot be Caged!",
+      "grades": [
+        "bronze"
+      ],
+      "secret": true,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/she-cannot-be-caged",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#She_Cannot_be_Caged!"
+      ]
+    },
+    {
+      "qid": "Q138798349",
+      "name": "Taking Blood",
+      "grades": [
+        "bronze"
+      ],
+      "secret": true,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/taking-blood",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Taking_Blood"
+      ]
+    },
+    {
+      "qid": "Q138798350",
+      "name": "Leave No One Behind",
+      "grades": [
+        "bronze"
+      ],
+      "secret": true,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/leave-no-one-behind",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Leave_No_One_Behind"
+      ]
+    },
+    {
+      "qid": "Q138798351",
+      "name": "Murder in Baldur's Gate",
+      "grades": [
+        "bronze"
+      ],
+      "secret": true,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/murder-in-baldurs-gate",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Murder_in_Baldur's_Gate"
+      ]
+    },
+    {
+      "qid": "Q138798352",
+      "name": "Mind Blown",
+      "grades": [
+        "bronze"
+      ],
+      "secret": true,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/mind-blown",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Mind_Blown"
+      ]
+    },
+    {
+      "qid": "Q138798353",
+      "name": "Kill Two Birds with One Gnome",
+      "grades": [
+        "bronze"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/kill-two-birds-with-one-gnome",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Kill_Two_Birds_with_One_Gnome"
+      ]
+    },
+    {
+      "qid": "Q138798355",
+      "name": "Busker",
+      "grades": [
+        "bronze"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/busker",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Busker"
+      ]
+    },
+    {
+      "qid": "Q138798356",
+      "name": "Action Surge",
+      "grades": [
+        "bronze"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/action-surge",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Action_Surge"
+      ]
+    },
+    {
+      "qid": "Q138798357",
+      "name": "Fists of Fury",
+      "grades": [
+        "bronze"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/fists-of-fury",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Fists_of_Fury"
+      ]
+    },
+    {
+      "qid": "Q138798358",
+      "name": "Devil's in the Details",
+      "grades": [
+        "bronze"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/devils-in-the-details",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Devil's_in_the_Details"
+      ]
+    },
+    {
+      "qid": "Q138798359",
+      "name": "Pest Control",
+      "grades": [
+        "bronze"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/pest-control",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Pest_Control"
+      ]
+    },
+    {
+      "qid": "Q138798360",
+      "name": "A Grym Fate",
+      "grades": [
+        "bronze"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/a-grym-fate",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#A_Grym_Fate"
+      ]
+    },
+    {
+      "qid": "Q138798361",
+      "name": "Non-invasive Procedure",
+      "grades": [
+        "bronze"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/non-invasive-procedure",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Non-invasive_Procedure"
+      ]
+    },
+    {
+      "qid": "Q138798362",
+      "name": "Penny Pincher",
+      "grades": [
+        "bronze"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/penny-pincher",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Penny_Pincher"
+      ]
+    },
+    {
+      "qid": "Q138798363",
+      "name": "No Free Lunches",
+      "grades": [
+        "bronze"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/no-free-lunches",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#No_Free_Lunches"
+      ]
+    },
+    {
+      "qid": "Q138798364",
+      "name": "Fancy Footwork",
+      "grades": [
+        "bronze"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/fancy-footwork",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Fancy_Footwork"
+      ]
+    },
+    {
+      "qid": "Q138798365",
+      "name": "First Blood",
+      "grades": [
+        "bronze"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/first-blood",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#First_Blood"
+      ]
+    },
+    {
+      "qid": "Q138798366",
+      "name": "Interfectorem Draconis",
+      "grades": [
+        "bronze"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/interfectorem-draconis",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Interfectorem_Draconis"
+      ]
+    },
+    {
+      "qid": "Q138798367",
+      "name": "Crash Landing",
+      "grades": [
+        "bronze"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/crash-landing",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Crash_Landing"
+      ]
+    },
+    {
+      "qid": "Q138798368",
+      "name": "Bottoms Up",
+      "grades": [
+        "bronze"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/bottoms-up",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Bottoms_Up"
+      ]
+    },
+    {
+      "qid": "Q138798369",
+      "name": "Shove Off",
+      "grades": [
+        "bronze"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/shove-off",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Shove_Off"
+      ]
+    },
+    {
+      "qid": "Q138798370",
+      "name": "Bookworm",
+      "grades": [
+        "bronze"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/bookworm",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Bookworm"
+      ]
+    },
+    {
+      "qid": "Q138798371",
+      "name": "Punch Drunk",
+      "grades": [
+        "bronze"
+      ],
+      "secret": true,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/punch-drunk",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Punch_Drunk"
+      ]
+    },
+    {
+      "qid": "Q138798372",
+      "name": "Fetch Quest",
+      "grades": [
+        "bronze"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/fetch-quest",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Fetch_Quest"
+      ]
+    },
+    {
+      "qid": "Q138798373",
+      "name": "Repairing the Weave",
+      "grades": [
+        "bronze"
+      ],
+      "secret": true,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/repairing-the-weave",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Repairing_the_Weave"
+      ]
+    },
+    {
+      "qid": "Q138798374",
+      "name": "The Lich-Queen's Wrath",
+      "grades": [
+        "bronze"
+      ],
+      "secret": true,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/the-lich-queens-wrath",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#The_Lich-Queen's_Wrath"
+      ]
+    },
+    {
+      "qid": "Q138798375",
+      "name": "To Bloom in Darkest Night",
+      "grades": [
+        "bronze"
+      ],
+      "secret": true,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/to-bloom-in-darkest-night",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#To_Bloom_in_Darkest_Night"
+      ]
+    },
+    {
+      "qid": "Q138798376",
+      "name": "Hot Date",
+      "grades": [
+        "bronze"
+      ],
+      "secret": true,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/hot-date",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Hot_Date"
+      ]
+    },
+    {
+      "qid": "Q138798377",
+      "name": "Just a Nibble",
+      "grades": [
+        "bronze"
+      ],
+      "secret": true,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/just-a-nibble",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Just_a_Nibble"
+      ]
+    },
+    {
+      "qid": "Q138798378",
+      "name": "Loophole",
+      "grades": [
+        "bronze"
+      ],
+      "secret": true,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/loophole",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Loophole"
+      ]
+    },
+    {
+      "qid": "Q138798379",
+      "name": "Embrace Your Urge",
+      "grades": [
+        "bronze"
+      ],
+      "secret": true,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/embrace-your-urge",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Embrace_Your_Urge"
+      ]
+    },
+    {
+      "qid": "Q138798381",
+      "name": "Critical Hit",
+      "grades": [
+        "gold"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/critical-hit",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Critical_Hit"
+      ]
+    },
+    {
+      "qid": "Q138798382",
+      "name": "Foehammer",
+      "grades": [
+        "bronze"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/foehammer",
+      "exactMatch": [
+        "https://bg3.wiki/wiki/Achievements#Foehammer"
+      ]
+    },
+    {
+      "qid": "Q138798391",
+      "name": "Pride of Baldur's Gate",
+      "grades": [
+        "platinum"
+      ],
+      "secret": false,
+      "games": [
+        "Q64441774"
+      ],
+      "platforms": [
+        "PS5"
+      ],
+      "playstationTrophiesId": "baldurs-gate-iii/trophy/pride-of-baldurs-gate",
+      "exactMatch": []
+    }
+  ]
+}
